@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-01-01T00:00:00+00:00",
+  "platform": "reddit",
+  "operation": "reddit-search",
+  "target": "example brand",
+  "command": ["opencli", "reddit", "search", "example brand"],
+  "records": [
+    {
+      "id": "example-post",
+      "title": "Example result"
+    }
+  ]
+}

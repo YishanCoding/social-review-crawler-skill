@@ -1,0 +1,11 @@
+captures/
+.env
+.env.*
+!.env.example
+*.trace
+*.har
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social Review Crawler"
+  short_description: "Collect public social posts and comments safely"
+  default_prompt: "Use $social-review-crawler to collect public social posts and comments into normalized JSON."
