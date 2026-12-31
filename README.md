@@ -1,3 +1,5 @@
+<img src=".github/icon.png" alt="项目图标" width="96">
+
 # Social Review Crawler Skill
 
 An agent-ready, read-only workflow for collecting public posts and comments from Reddit, Twitter/X, Facebook, Instagram, TikTok, and YouTube.
